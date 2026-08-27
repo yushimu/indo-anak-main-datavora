@@ -1,0 +1,17 @@
+{
+  "name": "Petualangan Bahasa Indonesia Ceria",
+  "short_name": "BI Ceria",
+  "description": "Game edukasi Bahasa Indonesia: kosakata, kalimat, tanda baca, membaca, menyimak. Main sendiri atau bareng teman.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF6E9",
+  "theme_color": "#0CA678",
+  "lang": "id",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
